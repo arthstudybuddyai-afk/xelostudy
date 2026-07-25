@@ -1,0 +1,26 @@
+
+export const INDIAN_LOCATIONS = [
+  "Agartala", "Agra", "Ahmedabad", "Aizawl", "Ajmer", "Akola", "Alappuzha", "Aligarh", "Allahabad", "Alwar", "Ambala", "Amravati", "Amritsar", "Anand", "Anantapur", "Arrah", "Asansol", "Aurangabad", "Avadi", "Azamgarh",
+  "Badlapur", "Bagaha", "Bahadurgarh", "Baharampur", "Bahraich", "Baleshwar", "Ballia", "Bally", "Bhilai", "Bhilwara", "Bhimavaram", "Bhind", "Bhiwandi", "Bhiwani", "Bhopal", "Bhubaneswar", "Bhusawal", "Bidar", "Bidhan Nagar", "Bihar Sharif", "Bijapur", "Bikaner", "Bilaspur", "Bokaro", "Bulandshahr", "Burhanpur", "Buxar",
+  "Chandigarh", "Chandrapur", "Chapra", "Chennai", "Chhapra", "Chico", "Chikkamagaluru", "Chitradurga", "Chittorgarh", "Chittoor", "Coimbatore", "Cuttack",
+  "Darbhanga", "Davanagere", "Dehradun", "Dehri", "Delhi", "Deoghar", "Dewas", "Dhanbad", "Dharmavaram", "Dhenkanal", "Dholpur", "Dhule", "Dibrugarh", "Dimapur", "Dindigul", "Durg", "Durgapur",
+  "Eluru", "Erode", "Etawah",
+  "Faridabad", "Farrukhabad", "Fatehpur", "Firozabad",
+  "Gandhidham", "Gandhinagar", "Gangtok", "Gaya", "Ghaziabad", "Ghazipur", "Giridih", "Gopalpur", "Gorakhpur", "Gudivada", "Gulbarga", "Guna", "Guntur", "Gurdaspur", "Gurgaon", "Guwahati", "Gwalior",
+  "Haldia", "Haldwani", "Hapur", "Haridwar", "Hassan", "Hathras", "Hazaribagh", "Hindupur", "Hisar", "Hoshangabad", "Hoshiarpur", "Hubli-Dharwad", "Hugli-Chuchura", "Hyderabad",
+  "Ichalkaranji", "Imphal", "Indore", "Itarsi", "Itanagar",
+  "Jabalpur", "Jagdalpur", "Jaipur", "Jalandhar", "Jalgaon", "Jalna", "Jamalpur", "Jammu", "Jamnagar", "Jamshedpur", "Jamui", "Jhansi", "Jhunjhunu", "Jodhpur", "Junagadh",
+  "Kadapa", "Kakinada", "Kalyan-Dombivli", "Kamarhati", "Kanpur", "Karaikudi", "Karimnagar", "Karnal", "Karur", "Kashipur", "Katihar", "Khammam", "Khandwa", "Kharagpur", "Kochi", "Kohima", "Kolar", "Kolhapur", "Kolkata", "Kollam", "Korba", "Kota", "Kottayam", "Kozhikode", "Kullu", "Kumbakonam", "Kurnool",
+  "Latur", "Loni", "Lucknow", "Ludhiana",
+  "Machilipatnam", "Madanapalle", "Madhyamgram", "Madurai", "Mahbubnagar", "Maheshtala", "Mainpuri", "Malda", "Malegaon", "Mangalore", "Mango", "Mathura", "Mau", "Medininagar", "Meerut", "Mira-Bhayandar", "Mirzapur", "Moradabad", "Morena", "Motihari", "Mumbai", "Munger", "Muzaffarnagar", "Muzaffarpur", "Mysore",
+  "Nadiad", "Nagercoil", "Nagpur", "Naihati", "Nanded", "Nandyal", "Nangloi Jat", "Nashik", "Navi Mumbai", "Navsari", "Nellore", "New Delhi", "Nizamabad", "Noida", "North Dumdum",
+  "Ongole", "Orai", "Ozhukarai",
+  "Pali", "Pallavaram", "Panchkula", "Panihati", "Panipat", "Panvel", "Parbhani", "Patiala", "Patna", "Phagwara", "Pimpri-Chinchwad", "Pondicherry", "Pune", "Puri", "Purnia",
+  "Raebareli", "Raichur", "Raiganj", "Raipur", "Rajahmundry", "Rajkot", "Rajpur Sonarpur", "Ramagundam", "Rampur", "Ranchi", "Ratlam", "Rewa", "Rewari", "Rishikesh", "Rohtak", "Roorkee", "Rourkela",
+  "Sagar", "Saharanpur", "Saharsa", "Salem", "Sambalpur", "Sambhal", "Sangli", "Santipur", "Satara", "Satna", "Secunderabad", "Sehore", "Seoni", "Serampore", "Shahjahanpur", "Shillong", "Shimla", "Shimoga", "Shivpuri", "Sikar", "Silchar", "Siliguri", "Singrauli", "Sirsa", "Siwan", "Solapur", "Sonipat", "South Dumdum", "Sri Ganganagar", "Srinagar", "Surat", "Surendranagar Dudhrej",
+  "Tadepalligudem", "Tadpatri", "Tenali", "Tezpur", "Thane", "Thanjavur", "Thiruvananthapuram", "Thoothukudi", "Thrissur", "Tinsukia", "Tiruchirappalli", "Tirunelveli", "Tirupati", "Tiruppur", "Tiruvottiyur", "Tumkur",
+  "Udaipur", "Ujjain", "Ulhasnagar", "Uluberia", "Unnao",
+  "Vadodara", "Varanasi", "Vasai-Virar", "Vellore", "Vijayawada", "Visakhapatnam", "Vizianagaram",
+  "Warangal", "Wardha",
+  "Yamunanagar", "Yavatmal"
+];

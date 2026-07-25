@@ -1,0 +1,10 @@
+{
+  "name": "XeloStudy: Tutor Bridge",
+  "description": "Connecting students with expert local tutors. Watch lessons, filter by city, and bridge the academic gap.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

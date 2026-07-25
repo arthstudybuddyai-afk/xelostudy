@@ -1,0 +1,17 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /teachers/{docId} {
+      allow read, write: if true;
+    }
+    match /broadcasts/{docId} {
+      allow read, write: if true;
+    }
+    match /teacher_notifications/{docId} {
+      allow read, write: if true;
+    }
+    match /feedback/{docId} {
+      allow read, write: if true;
+    }
+  }
+}

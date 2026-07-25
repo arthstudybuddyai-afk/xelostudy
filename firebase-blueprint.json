@@ -1,0 +1,48 @@
+{
+  "entities": {
+    "teachers": {
+      "fields": {
+        "name": { "type": "string", "description": "Teacher full name" },
+        "email": { "type": "string", "description": "Teacher email address" },
+        "phone": { "type": "string", "description": "Teacher phone contact" },
+        "location": { "type": "string", "description": "Teacher location or city" },
+        "likes": { "type": "number", "description": "Total endorsements" },
+        "createdAt": { "type": "number", "description": "Timestamp of profile creation" },
+        "updatedAt": { "type": "number", "description": "Timestamp of profile update" }
+      }
+    },
+    "broadcasts": {
+      "fields": {
+        "teacherEmail": { "type": "string", "description": "Email of author teacher" },
+        "teacherName": { "type": "string", "description": "Name of author teacher" },
+        "teacherLocation": { "type": "string", "description": "Location of author teacher" },
+        "teacherPhone": { "type": "string", "description": "Phone number of teacher" },
+        "videoUrl": { "type": "string", "description": "YouTube or video embed URL" },
+        "externalUrl": { "type": "string", "description": "External resource link" },
+        "title": { "type": "string", "description": "Title of the broadcast" },
+        "topic": { "type": "string", "description": "Subject or academic topic" },
+        "likes": { "type": "number", "description": "Total likes count" },
+        "views": { "type": "number", "description": "Total views count" },
+        "submittedAt": { "type": "number", "description": "Timestamp submitted" },
+        "status": { "type": "string", "description": "Status: approved, pending, or rejected" }
+      }
+    },
+    "teacher_notifications": {
+      "fields": {
+        "message": { "type": "string", "description": "Notification content" },
+        "timestamp": { "type": "number", "description": "Timestamp sent" },
+        "read": { "type": "boolean", "description": "Read status" },
+        "targetEmail": { "type": "string", "description": "Target recipient email" }
+      }
+    },
+    "feedback": {
+      "fields": {
+        "userEmail": { "type": "string", "description": "Student or user email" },
+        "teacherEmail": { "type": "string", "description": "Target teacher email" },
+        "rating": { "type": "number", "description": "Star rating 1 to 5" },
+        "comment": { "type": "string", "description": "Feedback message text" },
+        "timestamp": { "type": "number", "description": "Timestamp created" }
+      }
+    }
+  }
+}
